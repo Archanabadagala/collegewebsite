@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Static Website - Single Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Academics University</h1>
+    <nav>
+        <img src="/image1.jpg" alt="logo of college" height="50"/>
+        <a href="#home" >Home</a>
+        <a href="#login" >Login</a>
+        <a href="#resgister" >Register</a>
+        <a href="#test" >Test</a>
+        <a href="#results" >Results</a>
+    </nav>
+</header>
+
+<!-- Home -->
+<section id="home" class="page">
+    
+    <img src="/image2.jpg" alt="University"/ >
+</section>
+
+<!-- Login -->
+ <section id="login" class="wrapper">
+<div class="wrapper">
+    <form action="">
+
+        <h1>login</h1>
+        <div class="input-box">
+            <input type="text"
+            placeholder="Username" required>
+            <i class="bx bxs-user"></i>
+        </div>
+        <div class="input-box">
+            <input type="password"
+            placeholder="password" required>
+            <i class="bx bxs-lock-alt"></i>
+        </div>
+        <div class="remember-forget">
+            <label>
+                <input type="checkbox">Remember me</label>
+            <a href="#">forgot password?</a>
+        </div>
+        <button type="submit" class="btn">login</button>
+        <div class="register-link">
+            <p>Don't have an account?<a href="#"> Register</a>
+            </p>
+        </div>
+    </form>
+</div>
+</section>
+<!-- Register -->
+<section id="register" class=" page2" >
+    <form>
+        <label>Name:</label>
+        <input type="text" required>
+        <label>Email:</label>
+        <input type="email" required>
+        <label>Password:</label>
+        <input type="password" required>
+        <label>Confirm Password:</label>
+        <input type="password" required>
+        <button type="submit">Register</button>
+    </form>
+</section>
+
+<!-- Test -->
+<section id="test" class="page 3">
+    <h1 > Test</h1>
+    <form id="testForm">
+        <p>1. What is 2 + 2?</p>
+        <input type="radio" name="q1" value="4"> 4<br>
+        <input type="radio" name="q1" value="3"> 3<br>
+
+        <p>2. HTML stands for?</p>
+        <input type="radio" name="q2" value="Hyper Text Markup Language"> Hyper Text Markup Language<br>
+        <input type="radio" name="q2" value="Hyper Text Makeup Language"> Hyper Text Makeup Language<br>
+
+        <button type="button" onclick="calculateScore()">Submit Test</button>
+    </form>
+</section>
+
+<!-- Results -->
+<section id="results" class="page4">
+    <h1 > Test Results </h1><br>
+    
+    <h2>Score:2/2</h2>
+</section>
+   
+    
+</body>
+</html>
